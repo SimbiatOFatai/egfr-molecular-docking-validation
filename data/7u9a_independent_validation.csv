@@ -1,0 +1,2 @@
+PDB_ID,Ligand_State,Docking_Method,Docking_Score,Glide_RMSD_to_Input_A,Crystallographic_RMSD_A,Heavy_Atom_Count,Molecular_Identity_Match,Independent_Alignment
+7U9A,Structure24,Glide XP,-9.453,0.209,0.22875902738186213,23,True,False
