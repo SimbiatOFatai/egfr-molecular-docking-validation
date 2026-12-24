@@ -52,7 +52,8 @@ The workflow integrates structure-based molecular docking, Python-based data ana
 | Epik | Ligand state generation |
 | PROPKA | Protonation state assessment |
 | Glide XP | Molecular docking |
-| OPLS4 | Force field |
+| OPLS4 | Protein preparation and restrained minimization |
+| OPLS_2005 | Receptor grid generation| Force field |
 | Python 3.14.6 | Computational analysis |
 | Pandas 3.0.3 | Data processing |
 | NumPy 2.4.6 | Numerical analysis |
@@ -105,7 +106,13 @@ The following grid parameters were recovered from the Maestro docking export.
 | Inner grid dimensions | 10 × 10 × 10 Å |
 | Outer grid dimensions | 25.188 × 25.188 × 25.188 Å |
 
-The exported grid filename contains a 7U94 label, although the receptor metadata identifies 7U9A. Grid provenance requires confirmation.
+The receptor grid was generated using the prepared EGFR
+structure (PDB ID: 7U9A) with the OPLS_2005 force field.
+
+Receptor identity was verified using the original Maestro
+structure metadata, grid-generation input and execution log.
+Grid coordinates and dimensions were cross-checked against
+the exported docking results.
 
 ### 4. Molecular Docking
 
@@ -206,7 +213,7 @@ Chemical identity verification confirmed that both exported ligand structures ma
 
 Structure24 demonstrated the most favourable docking score and lowest RMSD to input, while Structure25 exhibited the most negative Glide Emodel value.
 
-These findings support successful binding-pose recovery for the selected ligand under the tested docking conditions, subject to confirmation of receptor grid provenance.
+These findings support successful binding-pose recovery for the selected ligand under the tested docking conditions.
 
 Glide RMSD to input and independently calculated crystallographic pose RMSD represent distinct measurements and should not be interpreted interchangeably.
 
