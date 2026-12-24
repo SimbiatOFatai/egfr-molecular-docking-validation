@@ -178,11 +178,11 @@ Structure25 exhibited the most negative Glide Emodel value.
 
 ### Redocked Ligand
 
-![Redocked Structure24](figures/7u9a_redocked_structure24.webp)
+![Redocked Structure24](figures/7u9a_redocked_structure24.png)
 
 ### Structural Overlay
 
-![Crystallographic and redocked ligand overlay](figures/7u9a_ligand_overlay.webp)
+![Structural overlay](figures/7u9a_ligand_overlay.png)
 
 Direct structural overlay of the crystallographic ligand and Glide XP-redocked Structure24 without independent ligand alignment.
 
